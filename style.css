@@ -1,0 +1,41 @@
+.main{
+    background-color:black;
+    color :white;
+    font-size: 16px;
+    width:500px;
+    height: 300px;
+}
+body{
+ background-image:url('https://www.w3schools.com/w3images/fjords.jpg');
+width:500px;    
+height:500px;
+background-repeat:no-repeat;
+background-position: center;
+background-attachment: scroll;  
+}
+.grad{ 
+    background: linear-gradient(to right, red, blue, green, yellow);
+    width: 500px;
+    height: 500px;
+    margin-top: 20px;
+}
+.grad1{
+    background: radial-gradient(red, blue, green, yellow);
+    width: 500px;
+    height: 500px;
+    margin-top: 20px;
+}
+@keyframes example{
+    0% {background-color: red;}
+    25% {background-color: blue;}
+    50% {background-color: green;}
+    75% {background-color: yellow;}
+    100% {background-color: red;}
+}
+div{
+    animation-name: example;
+    animation-duration: 4s;
+    animation-iteration-count: infinite;
+    width:500px;
+    height: 300px;  
+margin-top:100px;}
